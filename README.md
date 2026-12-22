@@ -25,6 +25,8 @@ Telco Customer Churn dataset (Kaggle): 7,043 customers and 21 columns.
 5. **New customers leave the most.** Churn falls steadily as customers stay longer.
 6. **High Risk customers** (month-to-month and paying 70 or more per month) churn
    at **52.8%**, about double the company average.
+7. **Fiber optic customers churn at 41.9%**, much higher than the 26.5% company average.
+   This is worth investigating (price, service quality or competition).
 
 ## Charts
 
